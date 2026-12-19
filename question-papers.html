@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BCS302 and Java question papers</title>
+<meta name="claude:search" content="A question bank page that lists every question from four Digital Design and Computer Organization (BCS302) exam papers and one page of an object-oriented Java paper, grouped by paper and module with marks. It opens with bars showing which topics repeat across papers. Works like a previous-year question paper collection or exam revision sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#06222e);--ink:light-dark(#06222e,#e6f4f9);--ice:light-dark(#dff1f7,#0b3242);--line:light-dark(#c4dde6,#1d4a5c);--soft:light-dark(#43606b,#9fc0cc);--acc:#ff2e7e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px);font-weight:700}
+h2{font-size:clamp(26px,3.6vw,38px);font-weight:700}
+h3{font-size:20px;font-weight:500;margin:28px 0 8px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--ice)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:start}
+.lead{font-size:17px;max-width:60ch;margin:16px 0 0}
+.note{color:var(--soft);font-size:14px;margin-top:12px}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.2em;gap:10px;align-items:center;font-size:15px}
+.track{height:22px;background:var(--bg);border-radius:4px;overflow:hidden}
+.fill{height:100%;background:var(--ink);border-radius:4px}
+.fill.top{background:var(--acc)}
+.bar b{font-family:"Space Grotesk",sans-serif;text-align:end}
+.bars-h{font-family:"Space Grotesk",sans-serif;font-weight:500;margin:0 0 12px;font-size:18px}
+nav{position:sticky;top:0;z-index:2;background:var(--ink);padding:0 max(5vw,16px)}
+nav .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto}
+nav a{color:var(--bg);text-decoration:none;padding:13px 12px;font-weight:600;font-size:15px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:var(--acc);color:#fff;outline:none}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.paper{border-top:1px solid var(--line)}
+.paper:nth-of-type(even){background:var(--ice)}
+.meta{color:var(--soft);margin:8px 0 0}
+.warn{border-left:4px solid var(--acc);padding:8px 14px;margin:16px 0 0;background:var(--bg);max-width:70ch}
+.mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:0 clamp(24px,4vw,48px)}
+.or{display:flex;align-items:center;gap:12px;color:var(--acc);font-weight:700;font-family:"Space Grotesk",sans-serif;margin:10px 0}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:3.4em minmax(0,1fr) 2.6em;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.q{font-family:"Space Grotesk",sans-serif;font-weight:700}
+.m{justify-self:end;align-self:start;font-family:"Space Grotesk",sans-serif;font-size:14px;border:1.5px solid var(--ink);border-radius:20px;padding:0 8px;line-height:22px}
+li div{margin:0}
+li ul{margin:4px 0 0;padding-left:1.2em}
+.o{text-decoration:overline}
+pre{overflow-x:auto;background:var(--ink);color:var(--bg);padding:10px 12px;border-radius:6px;font-size:14px;margin:8px 0 0}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+footer{background:var(--ink);color:var(--bg);font-size:14px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) 2.6em}.bar .track{grid-column:1/-1;grid-row:2}li{grid-template-columns:2.8em minmax(0,1fr) 2.4em}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Flip-flops, MUX design, gate realisation and Verilog come up in every BCS302 paper</h1>
+      <p class="lead">This page has every question from the photos: four Digital Design and Computer Organization (BCS302) papers and page 2 of a Java paper. Each question shows its marks.</p>
+      <p class="note">The June/July 2025 make-up paper is page 1 only (Modules 1–3), and only page 2 of the Java paper was photographed. Complement bars that were hard to read in the photos are flagged where they occur.</p>
+    </div>
+    <div>
+      <p class="bars-h">How many of the 4 BCS302 papers ask each topic</p>
+      <div class="bars" id="bars"></div>
+    </div>
+  </div>
+</header>
+<nav aria-label="Papers"><div class="scroll" id="nav"></div></nav>
+<main id="papers"></main>
+<footer class="band"><div class="wrap">Transcribed from 8 photographs of library copies. Check the flagged expressions against the printed paper.</div></footer>
+
+<script>
+{
+const T=(q,m,t)=>({q,m,t});
+const o=s=>`<span class="o">${s}</span>`;
+
+const topics=[
+  ["K-map simplification",4],["NAND / NOR realisation",4],["Verilog / VHDL code",4],["Multiplexers",4],["Latches & flip-flops",4],
+  ["Single-bus data path",3],["Interrupt handling",3],["Bus arbitration",3],["Pipelining",3],
+  ["Addressing modes",2],["Memory hierarchy",2],["Cache mapping",2],["Carry look-ahead adder",2],["BCD to Excess-3",2],["Control sequences",2],["DMA",2]
+];
+
+const papers=[
+{id:"jun26-makeup",nav:"BCS302 Jun/Jul 2026 make-up",title:"BCS302 · June/July 2026 (summer / make-up)",meta:"Third semester B.E./B.Tech. · 3 hours · 100 marks · answer any five, one from each module",
+mods:[
+ {n:1,a:[
+  T("1a",10,`A digital system takes the month of the year as a 4-bit input: January = 0000, February = 0001, and so on. The output is 1 if the month has 31 days, otherwise 0. Treat input values beyond the 12 months as don't-cares. For F(A,B,C,D):<ul><li>(i) Write the Boolean expression in Σm and ΠM form.</li><li>(ii) Simplify it in SOP form using a K-map.</li><li>(iii) Implement it using AND, OR and NOT gates.</li></ul>`),
+  T("1b",10,"Find the minimum SOP expression for F(A,B,C,D) = Σm(1,3,4,11) + Σd(2,7,8,12,14,15) using a K-map, and realize it using NAND gates.")],
+ b:[
+  T("2a",10,"Implement F(A,B,C,D) = Σm(0,2,3,5,7,8,9,10,11,13,15) and find the prime and essential prime implicants."),
+  T("2b",5,"Write Verilog HDL code for E = (A + B)·C using dataflow modelling and gate-level modelling."),
+  T("2c",5,`Draw the logic diagram for this Verilog description:<pre><code>module circuit_A (A, B, C, F);
+input A, B, C;
+output F;
+wire w, x, y;
+xor (w, A, B);
+and (x, w, C);
+and (y, A, B);
+or  (F, x, y);</code></pre>`)]},
+ {n:2,a:[
+  T("3a",10,"What is a multiplexer? Construct an 8:1 MUX with the help of its logic expression. Also implement F(A,B,C,D) = Σm(1,2,5,6,9,12) using an 8:1 MUX."),
+  T("3b",10,"Design and explain a four-bit adder with carry look-ahead.")],
+ b:[
+  T("4a",10,"Derive the characteristic equations of the SR, T, JK and D flip-flops using truth tables and K-maps."),
+  T("4b",10,"What is a priority encoder? Explain it with the help of its truth table and logic expression.")]},
+ {n:3,a:[
+  T("5a",10,"Write a program to evaluate Y = (A + B) * (C + D) using one-address, two-address, three-address and zero-address instructions."),
+  T("5b",10,"What is an addressing mode? Explain the different types of addressing modes with examples.")],
+ b:[
+  T("6a",10,"Explain (i) indirection and pointers in detail and (ii) indexing and arrays."),
+  T("6b",10,"Explain assembly language notation in detail. Explain the concept of branching.")]},
+ {n:4,a:[
+  T("7a",10,"With a neat diagram, explain the memory hierarchy in a computer system. Also discuss how size, speed and cost per bit vary across the hierarchy."),
+  T("7b",10,"What is bus arbitration? Explain centralized and distributed bus arbitration with a neat diagram and timing diagram.")],
+ b:[
+  T("8a",10,"Explain how multiple interrupts are handled, with a neat diagram."),
+  T("8b",10,"What is cache memory? Explain the different mapping functions used in cache memory.")]},
+ {n:5,a:[
+  T("9a",10,"With a neat diagram, explain the single-bus processor data path."),
+  T("9b",10,"Write the control sequence for the instruction MOVE (R1), R2. Explain each step briefly.")],
+ b:[
+  T("10a",10,"What is a hazard? Explain in detail, with an example, the different types of hazards that occur during pipelining."),
+  T("10b",10,"Explain pipeline performance in detail with a neat diagram.")]}
+]},
+{id:"jun26",nav:"BCS302 Jun/Jul 2026",title:"BCS302 · June/July 2026",meta:"Third semester B.E./B.Tech. · 3 hours · 100 marks · answer any five, one from each module",
+warn:"Q1b: some literals carry complement bars that aren't legible in the photo. Check the printed paper.",
+mods:[
+ {n:1,a:[
+  T("1a",7,"Simplify these Boolean functions using K-maps and give the simplified expressions:<ul><li>(i) F1(A,B,C,D) = Σm(1,3,4,5,7,10,12)</li><li>(ii) F2(A,B,C,D) = Σm(5,8,9,10,11,12,13,14,15)</li></ul>"),
+  T("1b",8,"Simplify using 4-variable maps: F = ABCD + BCD + ACD + ABCD + ACD (complement bars unclear in the photo)."),
+  T("1c",5,"List the properties of Boolean algebra.")],
+ b:[
+  T("2a",7,"Minimize F = ΠM(0,1,2,6,11,12)·d(3,4,7,15) in POS form using a K-map and realize it with basic gates."),
+  T("2b",8,"Implement F(x,y,z) = Σm(0,1,3,5,6,7) with NAND gates."),
+  T("2c",5,"Explain the digital logic gates.")]},
+ {n:2,a:[
+  T("3a",7,"Design an AND gate in Verilog HDL using structural, dataflow and behavioral models."),
+  T("3b",8,"Design a BCD to Excess-3 code converter and draw the logic diagram of the implementation."),
+  T("3c",5,"Explain, with an example, the steps in the design procedure for a combinational circuit.")],
+ b:[
+  T("4a",7,"Write VHDL code for a 4-bit parallel adder."),
+  T("4b",8,"What is a multiplexer? Explain the 8:1 multiplexer with the help of its logic diagram and expression."),
+  T("4c",5,"What is a latch? Explain how the SR latch works.")]},
+ {n:3,a:[
+  T("5a",10,"With a neat diagram, explain the connection between the processor and the memory."),
+  T("5b",10,"What is performance measurement? Explain the overall SPEC rating for a computer across a program suite.")],
+ b:[
+  T("6a",10,"With a neat diagram, analyze the operational concepts of a computer. Give the operating steps."),
+  T("6b",10,"With a neat diagram, explain the single-bus architecture and the I/O interface for an input device.")]},
+ {n:4,a:[
+  T("7a",10,"What is DMA bus arbitration? Explain the different bus arbitration techniques."),
+  T("7b",10,"Explain (i) direct mapping, (ii) associative mapping and (iii) set-associative mapping functions.")],
+ b:[
+  T("8a",10,"Explain the memory hierarchy. Describe the effect of size, cost and speed."),
+  T("8b",10,"Differentiate interrupts and exceptions. Explain the polling and daisy-chain mechanisms in interrupt handling.")]},
+ {n:5,a:[
+  T("9a",10,"What is pipelining? Explain the 4-stage pipelining concept with an example."),
+  T("9b",10,"Write and explain the control sequence for executing an unconditional branch instruction.")],
+ b:[
+  T("10a",10,"Explain the internal organization of the processor."),
+  T("10b",10,"Write and explain the control sequence for executing the instruction ADD (R3), R1.")]}
+]},
+{id:"dec25",nav:"BCS302 Dec 2025/Jan 2026",title:"BCS302 · Dec 2025/Jan 2026",meta:"Third semester B.E./B.Tech. · 3 hours · 100 marks · answer any five, one from each module",
+warn:"Q1b and Q2b(ii): the complement bars are partly unclear in the photo. Check the printed paper.",
+mods:[
+ {n:1,a:[
+  T("1a",5,"Find the minimum expression for the POS expression F(A,B,C,D) = ΠM(0,1,5,7,9,13,15) + d(3,10)."),
+  T("1b",5,`Implement Y = A${o("B")} + B${o("C")} + ABC in SOP form using NOR gates.`),
+  T("1c",10,"Find the essential prime implicants of:<ul><li>F(w,x,y,z) = Σ(0,1,4,5,6,7,9,11,14,15)</li><li>F(A,B,C,D) = Σ(0,2,3,5,7,8,10,11,14,15)</li></ul>")],
+ b:[
+  T("2a",5,"Demonstrate positive and negative logic using an AND gate."),
+  T("2b",10,`Simplify these Boolean functions using K-maps:<ul><li>(i) F(P,Q,R,S) = Σ(0,2,5,7,8,10,13) + d(1,4,15)</li><li>(ii) F(A,B,C,D) = (${o("A")}+B+C)(${o("A")}+${o("C")}+D)(${o("B")}+C+D)</li></ul>`),
+  T("2c",5,"Explain dataflow modelling in Verilog with an example program.")]},
+ {n:2,a:[
+  T("3a",5,"Explain the difference between combinational and sequential circuits, with block diagrams and examples."),
+  T("3b",7,"Write Verilog programs to implement full adder and full subtractor circuits."),
+  T("3c",8,"Describe and explain the 4-bit adder with carry look-ahead.")],
+ b:[
+  T("4a",5,"Implement F(A,B,C,D) = Σm(1,3,4,11,12,13,14,15) using an 8:1 MUX."),
+  T("4b",7,"What is an encoder? Design an 8:3 encoder circuit with its logic diagram and truth table, and list its applications."),
+  T("4c",8,"What is a latch? Demonstrate how the SR flip-flop and D flip-flop work, and write their characteristic tables and equations.")]},
+ {n:3,a:[
+  T("5a",10,"What do you mean by an addressing mode? Explain any 5 addressing modes."),
+  T("5b",5,"Describe big-endian and little-endian address assignment."),
+  T("5c",5,"A program of 5000 machine instructions needs an average of 3 basic steps per instruction. Find the performance of a computer with a clock speed of 500 kHz.")],
+ b:[
+  T("6a",8,"Demonstrate branching operations using a loop that adds n numbers, with a block diagram."),
+  T("6b",7,"Show how X = (A * B) + (C * D) is executed on one-address and three-address processors in an accumulator organization."),
+  T("6c",5,"What are condition code flags? Give the significance of the N, Z, V and C flags.")]},
+ {n:4,a:[
+  T("7a",10,"Explain memory-mapped I/O and the I/O interface for an input device with a diagram."),
+  T("7b",10,"Explain DMA with a neat diagram.")],
+ b:[
+  T("8a",10,"Explain how interrupts from multiple devices are handled using the daisy chain and a priority scheme."),
+  T("8b",10,"Explain centralized and distributed bus arbitration approaches.")]},
+ {n:5,a:[
+  T("9a",10,"With a diagram, explain the single-bus organization of the data path inside a processor."),
+  T("9b",10,"Describe the basic idea of instruction pipelining.")],
+ b:[
+  T("10a",10,"Explain how the processor fetches a word from memory."),
+  T("10b",10,"Explain the pipeline performance of a processor and pipeline stalls.")]}
+]},
+{id:"jun25-makeup",nav:"BCS302 Jun/Jul 2025 make-up",title:"BCS302 · June/July 2025 (make-up)",meta:"Third semester B.E./B.Tech. · 3 hours · 100 marks · page 1 only",
+warn:"Page 2 (Q6–Q10) wasn't in the photos.",
+mods:[
+ {n:1,a:[
+  T("1a",10,"Use the basic theorems and postulates of Boolean algebra to reduce each expression to the minimum number of literals. Draw logic diagrams of the original and simplified expressions:<ul><li>(i) xy + x'z + yz</li><li>(ii) x + x'y</li></ul>"),
+  T("1b",10,"Simplify F(w,x,y,z) = Σ(1,3,7,11,15) with d(w,x,y,z) = Σ(0,2,5) using a K-map, and implement the simplified function with NAND gates.")],
+ b:[
+  T("2a",7,"Describe the map method for three variables."),
+  T("2b",7,"Explain positive and negative logic, and prove that positive AND is equal to negative OR."),
+  T("2c",6,"Write a Verilog gate-level description of the circuit in Fig. Q2(c). As drawn: G1 is an AND gate with inputs A and B, output w1. G2 is a NOT gate with input C, output E. G3 is an XOR gate with inputs w1 and E, output D.")]},
+ {n:2,a:[
+  T("3a",10,"Design a combinational circuit that converts a 4-bit BCD code to Excess-3 code."),
+  T("3b",10,"Design a 3-to-8 decoder. Also implement a full adder using a 3-to-8 decoder.")],
+ b:[
+  T("4a",10,"Describe a 4×1 MUX with its block diagram and truth table. Also write a behavioral Verilog model for the 4×1 MUX."),
+  T("4b",10,"What is a flip-flop? Explain the positive-edge-triggered D flip-flop.")]},
+ {n:3,a:[
+  T("5a",10,"With a neat block diagram, explain the functional units of a computer."),
+  T("5b",10,"Explain the basic instruction types with examples.")]}
+]},
+{id:"java",nav:"Java (page 2)",title:"Object-oriented programming with Java",meta:"Page 2 only · title page not photographed",
+mods:[
+ {n:3,label:"Module 3 (OR half)",a:[
+  T("6a",5,"Define interface, interface reference, variables in interfaces, nested interface, and multiple inheritance in Java."),
+  T("6b",5,"Explain the general form of an interface and of implementing an interface, with an example."),
+  T("6c",10,"Write a Java program that creates an interface <code>Resizable</code> with methods <code>resizeWidth(int width)</code> and <code>resizeHeight(int height)</code> that let an object be resized. Create a class <code>Rectangle</code> that implements <code>Resizable</code> and both resize methods.")]},
+ {n:4,a:[
+  T("7a",5,"Define package, access protection, importing packages, exception, and the exception types in Java."),
+  T("7b",5,"Summarize class member access in Java."),
+  T("7c",10,"Write a Java program that creates a package named <code>mypack</code>, then imports and uses it in a suitable class.")],
+ b:[
+  T("8a",5,"Define the <code>try</code>, <code>catch</code>, <code>throw</code>, <code>throws</code> and <code>finally</code> keywords in Java exception handling."),
+  T("8b",5,"Explain the general form of an exception-handling block and the <code>throws</code> clause in Java exception handling."),
+  T("8c",10,"Write a Java program that raises a custom (user-defined) exception for division by zero using <code>try</code>, <code>catch</code>, <code>throw</code> and <code>finally</code>.")]},
+ {n:5,a:[
+  T("9a",5,"Define multithreaded programming, thread priorities, synchronization, messaging, and the main thread in Java."),
+  T("9b",5,"Explain the different ways of creating threads in Java."),
+  T("9c",10,"Write Java code to demonstrate auto-boxing and auto-unboxing of type wrappers.")],
+ b:[
+  T("10a",5,"Define inter-thread communication, enumeration, type wrappers, auto-boxing and auto-unboxing in Java."),
+  T("10b",5,"Explain the <code>values()</code> and <code>valueOf()</code> methods in Java, with syntax."),
+  T("10c",10,"Write a Java program that creates threads using the <code>Runnable</code> interface. The <code>start</code> method starts each new thread, and the <code>run</code> method calls <code>sleep()</code> to suspend the thread for 500 milliseconds.")]}
+]}
+];
+
+document.getElementById("bars").innerHTML=topics.map(([n,c])=>`<div class="bar"><span>${n}</span><div class="track"><div class="fill${c===4?" top":""}" style="width:${c*25}%"></div></div><b>${c} / 4</b></div>`).join("");
+document.getElementById("nav").innerHTML=papers.map(p=>`<a href="#${p.id}">${p.nav}</a>`).join("");
+
+const list=qs=>`<ol>${qs.map(x=>`<li><span class="q">Q${x.q}</span><div>${x.t}</div><span class="m" title="${x.m} marks">${x.m}</span></li>`).join("")}</ol>`;
+document.getElementById("papers").innerHTML=papers.map(p=>`
+<section class="band paper" id="${p.id}"><div class="wrap">
+  <h2>${p.title}</h2>
+  <p class="meta">${p.meta}</p>
+  ${p.warn?`<p class="warn">${p.warn}</p>`:""}
+  <div class="mods">${p.mods.map(m=>`<div><h3>${m.label||"Module "+m.n}</h3>${list(m.a)}${m.b?`<div class="or">OR</div>${list(m.b)}`:""}</div>`).join("")}</div>
+</div></section>`).join("");
+}
+</script>
+</body>
+</html>
