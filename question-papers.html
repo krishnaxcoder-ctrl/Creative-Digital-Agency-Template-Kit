@@ -43,7 +43,8 @@ nav a:hover,nav a:focus-visible{background:var(--acc);color:#fff;outline:none}
 .or{display:flex;align-items:center;gap:12px;color:var(--acc);font-weight:700;font-family:"Space Grotesk",sans-serif;margin:10px 0}
 .or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
 ol{list-style:none;margin:0;padding:0}
-li{display:grid;grid-template-columns:3.4em minmax(0,1fr) 2.6em;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+ol>li{display:grid;grid-template-columns:3.4em minmax(0,1fr) 2.6em;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+li li{padding:2px 0}
 .q{font-family:"Space Grotesk",sans-serif;font-weight:700}
 .m{justify-self:end;align-self:start;font-family:"Space Grotesk",sans-serif;font-size:14px;border:1.5px solid var(--ink);border-radius:20px;padding:0 8px;line-height:22px}
 li div{margin:0}
@@ -53,7 +54,7 @@ pre{overflow-x:auto;background:var(--ink);color:var(--bg);padding:10px 12px;bord
 code{font-family:ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
 footer{background:var(--ink);color:var(--bg);font-size:14px}
 @media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) 2.6em}.bar .track{grid-column:1/-1;grid-row:2}li{grid-template-columns:2.8em minmax(0,1fr) 2.4em}}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) 2.6em}.bar .track{grid-column:1/-1;grid-row:2}ol>li{grid-template-columns:2.8em minmax(0,1fr) 2.4em}}
 </style>
 </head>
 <body>
